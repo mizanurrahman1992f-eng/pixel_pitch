@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Pitch",
+  "description": "Retro 16-bit arcade football with real-time online multiplayer, customizable pixel art teams, and a live chiptune soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
